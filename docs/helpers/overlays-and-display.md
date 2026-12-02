@@ -250,8 +250,8 @@ menu; the default slot still receives `close` for anything else.
 
 | `Menu` prop | Default | Purpose |
 | --- | --- | --- |
-| `width` | `200` | Pixels, or `'trigger'` to match the trigger and follow it. |
-| `minWidth` | `null` | The floor for `width="trigger"`. |
+| `width` | `200` | Pixels, `'trigger'` to match the trigger and follow it, or `'content'` to grow with the longest entry, up to the window. |
+| `minWidth` | `null` | The floor for `width="trigger"` and `width="content"`. |
 | `maxHeight` | `null` | Scrolls the list beyond this height; the checked item is in view on open. |
 | `side`, `align`, `offset` | `'bottom'`, `null`, `4` | As for `Popover`; the menu flips when its side has no room. |
 | `trigger` | `'click'` | `context` makes `#trigger` an area that opens the menu at the pointer on right-click and long-press. |

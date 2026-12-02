@@ -37,6 +37,10 @@ export function useMenuWidth(props, triggerEl, open) {
     const minWidth = computed(() => props.menuMinWidth ?? (props.variant === 'field' ? 0 : FILTER_MIN_WIDTH));
 
     return computed(() => {
+        if (props.menuWidth === 'content') {
+            return null;
+        }
+
         if (props.menuWidth !== 'trigger') {
             return Number(props.menuWidth);
         }

@@ -35,6 +35,10 @@ const point = ref(null);
 const triggerId = ref(null);
 
 const isContext = computed(() => props.trigger === 'context');
+const panelStyle = computed(() => ({
+    ...(props.maxHeight ? { maxHeight: `${props.maxHeight}px` } : {}),
+    ...(props.width === 'content' ? { minWidth: props.minWidth ? `${props.minWidth}px` : undefined, maxWidth: 'calc(100vw - 16px)' } : {}),
+}));
 const popoverAnchor = computed(() => point.value ?? anchor.value);
 
 const menuWidth = useMenuWidth(
@@ -291,7 +295,7 @@ defineExpose({ openAt, close });
             :data-il-menu="id"
             class="il-menu__panel relative py-1 focus:outline-none"
             :class="maxHeight ? 'slim-scrollbar overflow-y-auto' : ''"
-            :style="maxHeight ? { maxHeight: `${maxHeight}px` } : undefined"
+            :style="panelStyle"
             @keydown="onPanelKeydown"
         >
             <slot :close="close" />
