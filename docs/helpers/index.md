@@ -83,6 +83,7 @@ that happens.
 | [Theming](/theming) | tokens, `il-*` class hooks, the theme object (`startVueIslands({ theme })`, `provideTheme`, `useTheme`), skins as data, the `materialTheme` preset |
 | [Selects & Inline Editing](/helpers/selects-and-editing) | `Combobox`, `MultiCombobox`, `MultiSelect`, `TreeSelect`, `OptionStrip`, `InlineEdit`, `FieldSegment`, `EditSegment`, `ChoiceSegment` |
 | [Overlays & Display](/helpers/overlays-and-display) | `Modal`, `FormModal`, `ConfirmHost`, `ToastHost`, `Popover`, `HoverCard`, `Sheet`, `Collapsible`, `ShimmerText`, `Menu`, `MenuItem`, `MenuGroup`, `MenuSeparator`, `MenuSub`, `Tooltip`, `Alert`, `Badge`, `Skeleton`, `Progress`, `Kbd`, `Separator`, `Avatar`, `PersonChip`, `Tabs`, `Card`, `CardMedia`, `List`, `ListItem`, `Table`, `SwipeRow`, `SwipeSlide` |
+| [Blocks](/helpers/blocks) | `SignInPanel` |
 
 ## Icons
 

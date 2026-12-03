@@ -54,6 +54,7 @@ export default defineConfig({
                { text: 'Buttons & Fields', link: '/helpers/buttons-and-fields' },
                { text: 'Selects & Inline Editing', link: '/helpers/selects-and-editing' },
                { text: 'Overlays & Display', link: '/helpers/overlays-and-display' },
+               { text: 'Blocks', link: '/helpers/blocks' },
             ],
          },
       ],

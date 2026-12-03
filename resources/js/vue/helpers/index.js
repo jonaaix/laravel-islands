@@ -30,6 +30,7 @@ export { default as Kbd } from './Kbd.vue';
 export { default as Progress } from './Progress.vue';
 export { default as Separator } from './Separator.vue';
 export { default as Sheet } from './Sheet.vue';
+export { default as SignInPanel } from './SignInPanel.vue';
 export { default as ShimmerText } from './ShimmerText.vue';
 export { default as HoverCard } from './HoverCard.vue';
 export { default as Tooltip } from './Tooltip.vue';
