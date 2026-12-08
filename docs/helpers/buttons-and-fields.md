@@ -313,6 +313,7 @@ alpha rail, presets and a format switch.
 | `presets` | 14 colours | Hex strings under the plane; `[]` hides the palette. |
 | `formats` | `['hex', 'rgb', 'hsl', 'hsv']` | Display formats. The model is always hex. |
 | `copyable` | `true` | A copy button beside the value. |
+| `inline` | `false` | Shows the picker itself, hex field inside, for a menu or panel the caller opens. |
 | `labels` | `{}` | `open`, `plane`, `hue`, `alpha`, `presets`, `copy`, `copied`. |
 
 ### `IconPicker`

@@ -22,6 +22,8 @@ const props = defineProps({
     formats: { type: Array, default: () => FORMATS },
     copyable: { type: Boolean, default: true },
     disabled: { type: Boolean, default: false },
+    /** Show the picker itself, with the hex field inside it, for a menu or panel the caller opens. */
+    inline: { type: Boolean, default: false },
     placeholder: { type: String, default: '#3bb6c8' },
     /** The words the picker needs — the application owns them. */
     labels: { type: Object, default: () => ({}) },
@@ -157,8 +159,8 @@ const isPreset = (value) => parseHex(value) && toHex(parseHex(value)) === toHex(
 </script>
 
 <template>
-    <div class="il-color-picker color-picker flex items-center gap-2" :data-state="open ? 'open' : 'closed'" :data-disabled="disabled || undefined">
-        <div class="w-40">
+    <div class="il-color-picker color-picker" :class="inline ? 'w-[248px]' : 'flex items-center gap-2'" :data-state="inline || open ? 'open' : 'closed'" :data-disabled="disabled || undefined">
+        <div v-if="!inline" class="w-40">
             <TextField
                 :model-value="text"
                 mono
@@ -169,7 +171,7 @@ const isPreset = (value) => parseHex(value) && toHex(parseHex(value)) === toHex(
             />
         </div>
 
-        <span ref="anchor" class="inline-flex">
+        <span v-if="!inline" ref="anchor" class="inline-flex">
             <button
                 type="button"
                 :disabled="disabled"
@@ -181,8 +183,8 @@ const isPreset = (value) => parseHex(value) && toHex(parseHex(value)) === toHex(
             ></button>
         </span>
 
-        <Popover :anchor="anchor" :open="open" :width="272" @close="open = false">
-            <div class="space-y-3 p-3">
+        <component :is="inline ? 'div' : Popover" v-bind="inline ? {} : { anchor, open, width: 272 }" v-on="inline ? {} : { close: () => { open = false; } }">
+            <div class="space-y-3" :class="inline ? '' : 'p-3'">
                 <div
                     role="application"
                     tabindex="0"
@@ -270,9 +272,18 @@ const isPreset = (value) => parseHex(value) && toHex(parseHex(value)) === toHex(
                         </IconButton>
                     </div>
 
-                    <code class="il-color-picker__value block truncate font-mono text-xs text-il-neutral-700 dark:text-il-neutral-200">{{ display }}</code>
+                    <TextField
+                        v-if="inline"
+                        :model-value="text"
+                        mono
+                        :placeholder="placeholder"
+                        :disabled="disabled"
+                        @update:model-value="onTyped"
+                        @blur="onBlur"
+                    />
+                    <code v-else class="il-color-picker__value block truncate font-mono text-xs text-il-neutral-700 dark:text-il-neutral-200">{{ display }}</code>
                 </div>
             </div>
-        </Popover>
+        </component>
     </div>
 </template>
