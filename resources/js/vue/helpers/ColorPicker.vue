@@ -255,7 +255,7 @@ const isPreset = (value) => parseHex(value) && toHex(parseHex(value)) === toHex(
                 </div>
 
                 <div class="space-y-2 border-t border-il-neutral-200 pt-3 dark:border-white/10">
-                    <div class="flex items-center justify-between gap-2">
+                    <div v-if="formatOptions.length > 1 || copyable" class="flex items-center justify-between gap-2">
                         <OptionStrip
                             v-if="formatOptions.length > 1"
                             variant="segmented"
