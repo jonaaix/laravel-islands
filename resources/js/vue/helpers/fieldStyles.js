@@ -81,7 +81,6 @@ export function textareaClasses(opts = {}) {
 
     return [
         opts.base ?? FIELD_BASE,
-        'il-textarea',
         'py-2',
         shape,
         size,
