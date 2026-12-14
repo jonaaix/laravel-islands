@@ -113,7 +113,7 @@ single utility class; use the attribute where a bare class does not win.
 | Combobox | `il-combobox` · `data-variant` `data-state` | `__trigger` `__backdrop` `__menu` `__search` `__list` `__loading` `__clear-option` `__option` `__empty` |
 | ConfirmHost | | `il-confirm__title` · `data-tone` · `il-confirm__message` |
 | DateRangeField | `il-date-range-field` · `data-variant` `data-state` `data-disabled` | `__input` `__open` `__trigger` `__picker` `__shortcuts` `__months` `__calendar` `__days` `__footer` `__draft` |
-| DateTimeField | `il-date-time-field` · `data-mode` `data-variant` `data-state` `data-disabled` | `__input` `__open` `__shortcuts` `__picker` `__calendar` `__days` `__clock` `__footer` `__draft` |
+| DateTimeField | `il-date-time-field` · `data-mode` `data-variant` `data-state` `data-disabled` | `__input` `__open` `__shortcuts` `__picker` `__calendar` `__days` `__clock` `__extra` `__footer` `__draft` |
 | EditButton | `il-edit-button` · `data-size` | `__glyph` |
 | EditSegment | `il-edit-segment` · `data-state` | `__editor` |
 | FieldCaption | `il-field-caption` | |

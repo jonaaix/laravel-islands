@@ -200,6 +200,10 @@ the browser's local time and shows a 24-hour clock.
 The month heading is a button: one press shows the twelve months, a second the surrounding
 years, so a far-off date is three clicks away.
 
+The `extra` slot adds rows of the application's own above the footer, such as a repeat
+choice; it receives the `draft` the calendar and clock currently show, and the application
+reads its own rows when the value is applied or cleared.
+
 `formatDateTime`, `parseTypedDateTime`, `toDateTimeModel` and `parseDateTimeModel` are exported
 alongside for a view that wants the same wording or parsing elsewhere.
 

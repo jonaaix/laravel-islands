@@ -543,6 +543,10 @@ const popoverWidth = computed(() => {
                 </div>
             </div>
 
+            <div v-if="$slots.extra" class="il-date-time-field__extra border-t border-il-neutral-200 p-3 dark:border-white/10">
+                <slot name="extra" :draft="draft" />
+            </div>
+
             <div class="il-date-time-field__footer flex items-center justify-between gap-2 border-t border-il-neutral-200 p-2 dark:border-white/10">
                 <Button size="sm" tone="ghost" @click="clear">{{ WORDS.clear }}</Button>
                 <div class="flex items-center gap-2">
